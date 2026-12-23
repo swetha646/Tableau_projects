@@ -50,7 +50,7 @@ An interactive dashboard designed to provide an overview of sales, profitability
 - Product Category
 - Delivery Status
 
-![Supply Chain Performance Dashboard](Dashboards/Supply%20Chain%20Performance%20Analysis.webp)
+![Supply Chain Performance Dashboard](Dashboards/Supply%20Chain%20Performance%20Analysis.png) 
 
 ## 🎯 Key Focus Areas
 
